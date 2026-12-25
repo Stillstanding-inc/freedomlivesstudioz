@@ -25,7 +25,7 @@ jobs:
         run: |
           set -e
           mkdir -p /tmp/audio
-          gh release download "$TAG" --pattern '*.flac' --dir /tmp/audio
+          gh release download "$TAG" --repo Stillstanding-inc/freedomlivesrecords --pattern '*.flac' --dir /tmp/audio
           ls -lh /tmp/audio
           mv /tmp/audio/01-just-another-jrunk.flac just-another-jrunk.flac
           mv /tmp/audio/02-the-silence-has-spoken.flac the-silence-has-spoken.flac
